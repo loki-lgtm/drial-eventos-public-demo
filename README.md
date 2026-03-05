@@ -5,7 +5,7 @@ Este repositório contém a estrutura de interface e o código-fonte de um prot�
 
 ##  Sobre o Projeto
 
-O objetivo deste projeto é demonstrar a implementação de uma interface moderna, responsiva e performática. O foco principal está na experiência do usuário (UX) e na aplicação de boas práticas de desenvolvimento web contemporâneo.
+O objetivo deste projeto é demonstrar a implementação de uma interface moderna e responsiva. O foco principal está na experiência do usuário (UX) e na organizacao de diferentes itens para um site bem estruturado.
 
 ### Principais Funcionalidades da Interface:
 - **Design Responsivo**: Adaptável a dispositivos móveis, tablets e desktops.
@@ -21,7 +21,21 @@ O objetivo deste projeto é demonstrar a implementação de uma interface modern
 - **Context API**: Gerenciamento de estado global para preferências de interface.
 - **Lucide React / Heroicons**: Biblioteca de ícones vetoriais.
 
+---
+
+
+### Instalar dependências
+
+npm install
+
+### Iniciar ambiente de desenvolvimento
+
+npm start
 
 ---
+
+
+
+
 
 
